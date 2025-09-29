@@ -1,10 +1,10 @@
 # ASR CLI — GigaAM RNNT wrapper
 
-Готовый к пушу мини‑проект с CLI‑скриптом для распознавания речи на базе `istupakov/onnx-asr` (GigaAM v2 RNNT).
+CLI‑скрипт для распознавания речи на базе `istupakov/onnx-asr` (GigaAM v2 RNNT).
 Поддерживает автоконвертацию аудио в WAV 16k mono, VAD, пунктуацию **RUPunct_big**, замену брендов,
 спикерную диаризацию (pyannote), чанкование длинных файлов и in‑memory сегментацию.
 
-Скрипт: `recognize_gigaam_rnnt.py` (основан на предоставленном вами файле).
+Скрипт: `recognize_gigaam_rnnt.py` 
 
 ## Возможности
 - Автоконвертация входа в WAV 16 kHz mono (через ffmpeg)

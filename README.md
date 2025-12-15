@@ -24,8 +24,8 @@ CLI‑скрипт для распознавания речи на базе `ist
 
 ## Установка (локально)
 ```bash
-# 1) Клонируйте ваш репозиторий (или создайте новый пустой на GitHub)
-git clone <ВАШ_РЕПОЗИТОРИЙ_URL> asr_cli_rnnt
+# 1) Клонируйте репозиторий
+git clone https://github.com/SavrOverSide/asr-cli-rnnt.git asr_cli_rnnt
 cd asr_cli_rnnt
 
 # 2) Создайте и активируйте виртуальную среду
@@ -87,16 +87,6 @@ docker run --rm -v $PWD:/work -w /work asr-cli   python recognize_gigaam_rnnt.py
 }
 ```
 
-## Как запушить в ваш GitHub
-```bash
-# В корне проекта
-git init
-git add .
-git commit -m "ASR CLI: initial commit"
-git branch -M main
-git remote add origin git@github.com:SavrOverSide/<REPO_NAME>.git  # или https://...
-git push -u origin main
-```
 
 ## Лицензия
-MIT (по желанию — измените при необходимости).
+MIT 
